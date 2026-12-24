@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
-# Add your final sitemap URL after purchasing a domain.
+
+Sitemap: https://innovativecurbappeal.com/sitemap.xml
